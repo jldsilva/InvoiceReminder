@@ -30,7 +30,7 @@
     <PackageVersion Include="AspNetCore.HealthChecks.NpgSql" Version="9.0.0" />
     <PackageVersion Include="Dapper" Version="2.1.100" />
     <PackageVersion Include="Dapper.SqlBuilder" Version="2.1.100" />
-    <PackageVersion Include="EFCore.BulkExtensions" Version="10.0.2" />
+    <PackageVersion Include="EFCore.BulkExtensions" Version="11.0.0" />
     <PackageVersion Include="EFCore.BulkExtensions.PostgreSql" Version="10.0.2" />
     <PackageVersion Include="Google.Apis.Gmail.v1" Version="1.78.0.4327" />
     <PackageVersion Include="itext" Version="9.8.1.1" />
